@@ -440,7 +440,7 @@
 //1434 patcher_style_update.rgz
 1435 patcher_style_update.rgz
 //1436 iteminfo.rgz
-1437 monster_size.rgz
+//1437 monster_size.rgz
 1438 mvp_card_sprites.gpf
 1439 sprite_qol.gpf
 1440 stateicon.gpf
@@ -475,4 +475,6 @@
 //1467 2026-11-17_Ragexe_1794974402.rgz
 //1468 2026-11-17_Raghash_1794974402.rgz
 1469 itemeffect.rgz
-1470 iteminfo.rgz
+//1470 iteminfo.rgz
+1471 iteminfo.rgz
+1472 monster_size.rgz

@@ -479,3 +479,4 @@
 //1471 iteminfo.rgz
 1472 monster_size.rgz
 1473 iteminfo.rgz
+1474 temporary_edits_4.gpf

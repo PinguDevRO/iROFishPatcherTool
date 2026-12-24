@@ -480,5 +480,6 @@
 1472 monster_size.rgz
 1473 iteminfo.rgz
 //1474 temporary_edits_4.gpf
-1475 temporary_edits_4.gpf
+//1475 temporary_edits_4.gpf
 1476 questinfo.rgz
+1477 temporary_edits_4.gpf
